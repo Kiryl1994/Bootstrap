@@ -1,0 +1,42 @@
+:root {
+  --btn-width: 200px;
+}
+
+@font-face {
+    font-family: ArialRegular, sans-serif;
+    src: url(../fonts/ArialRegular.TTF);
+}
+
+@font-face {
+    font-family: ArialBold, sans-serif;
+    src: url(../fonts/ArialBold.TTF);
+}
+
+body {
+    font-family: ArialRegular, sans-serif;
+}
+
+.btn-primary {
+  background-color: var(--bs-indigo);
+  border: var(--bs-indigo);
+  width: var(--btn-width);
+}
+
+.btn-primary-one {
+  background-color: rgba(20, 68, 138, 100%) !important;
+  border: 1px solid rgba(20, 68, 138, 100%);
+  color: white;
+  width: var(--btn-width);
+}
+
+.btn-primary-one:hover {
+  color: white;
+}
+
+.bg-primary-subtle {
+  background-color: rgba(20, 68, 138, 100%) !important;
+}
+
+.accordion-button::after {
+  filter: brightness(0) invert(1);
+}
